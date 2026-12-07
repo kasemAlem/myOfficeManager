@@ -1,5 +1,5 @@
 # Nudge-migration simulation target. Renovate rewrites the digests below on each
 # successful build of devfile-sample-python-basic-f5a5e in rhtap-integration-tenant.
-image: quay.io/redhat-user-workloads/rhtap-integration-tenant/devfile-sample-python-basic-f5a5e@sha256:0000000000000000000000000000000000000000000000000000000000000000
-imageRegistryProd: registry.redhat.io/nudge-sim/sample-a@sha256:0000000000000000000000000000000000000000000000000000000000000000
-imageRegistryStage: registry.stage.redhat.io/nudge-sim/sample-a@sha256:0000000000000000000000000000000000000000000000000000000000000000
+image: quay.io/redhat-user-workloads/rhtap-integration-tenant/devfile-sample-python-basic-f5a5e@sha256:c9debb65af70632117ca9bf18e537d1f3a5394ef3c3e258ee4e80105d338e181
+imageRegistryProd: registry.redhat.io/nudge-sim/sample-a@sha256:c9debb65af70632117ca9bf18e537d1f3a5394ef3c3e258ee4e80105d338e181
+imageRegistryStage: registry.stage.redhat.io/nudge-sim/sample-a@sha256:c9debb65af70632117ca9bf18e537d1f3a5394ef3c3e258ee4e80105d338e181
