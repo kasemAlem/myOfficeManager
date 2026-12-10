@@ -1,3 +1,3 @@
 # Nudge-migration verification target. Konflux nudges the digest below on each
 # successful push build of devfile-sample-python-basic-b323c in kalem-tenant.
-image: quay.io/redhat-user-workloads-stage/kalem-tenant/devfile-sample-python-basic-b323c@sha256:0000000000000000000000000000000000000000000000000000000000000000
+image: quay.io/redhat-user-workloads-stage/kalem-tenant/devfile-sample-python-basic-b323c@sha256:60b32e7101fab69075f3aac904ec41e82419974ddb19dbdc27c7947ad6c95855
